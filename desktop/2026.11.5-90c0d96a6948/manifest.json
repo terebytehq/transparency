@@ -1,0 +1,84 @@
+{
+  "schema": "terebyte/build-manifest/v1",
+  "product": "Terebyte desktop app",
+  "version": "2026.11.5",
+  "commit": "90c0d96a6948e5256356591900764932ddab0b7d",
+  "build": "https://github.com/terebytehq/terebyte/actions/runs/52985222858",
+  "madeAt": "2026-12-31T15:42:25.287Z",
+  "files": [
+    {
+      "platform": "Linux",
+      "name": "Terebyte_2026.11.5_amd64.AppImage",
+      "size": 102652408,
+      "sha256": "6f705ac70ac517b086ccba0a190dd68b635be1757812a02f708e2a08b720258b"
+    },
+    {
+      "platform": "Linux",
+      "name": "Terebyte_2026.11.5_amd64.AppImage.sig",
+      "size": 448,
+      "sha256": "5f7f185d63753370110ab43a3767b68eaa6954184fe213b2a8991fe69a84639b"
+    },
+    {
+      "platform": "Linux",
+      "name": "Terebyte_2026.11.5_amd64.deb",
+      "size": 26949366,
+      "sha256": "fcbe6f5d9ce00b49b30bc028aaeb7195c75495423ff4940ec20fb28a07e5ef08"
+    },
+    {
+      "platform": "Windows",
+      "name": "Terebyte_2026.11.5_x64-setup.exe",
+      "size": 16746398,
+      "sha256": "79610b722ff803103b5d2472183092def428096d2bbbc45b00974682ee60f00b"
+    },
+    {
+      "platform": "Windows",
+      "name": "Terebyte_2026.11.5_x64-setup.exe.sig",
+      "size": 448,
+      "sha256": "163bd5da425d9ef2ae00176fb3987f0cac8f73f10cff058f2fa690ff313b522b"
+    },
+    {
+      "platform": "macOS",
+      "name": "Terebyte_2026.11.5_universal.dmg",
+      "size": 44033516,
+      "sha256": "29c80f0689b1c7dd8dee739a980d1c54d8a175bb7c4ed84f39ca97c5fff0f528"
+    },
+    {
+      "platform": "macOS",
+      "name": "Terebyte.app.tar.gz",
+      "size": 45427327,
+      "sha256": "53da9249c7146b23a3c644d76046820353c1ef14eb4c5ad66f3ad136d88e3036"
+    },
+    {
+      "platform": "macOS",
+      "name": "Terebyte.app.tar.gz.sig",
+      "size": 432,
+      "sha256": "2c3b397580ab018d15427c54ecb7bbf8be8c1b0143507d1e10110064ebb3a6b0"
+    }
+  ],
+  "programs": [
+    {
+      "platform": "Linux",
+      "package": "Terebyte_2026.11.5_amd64.deb",
+      "program": "/usr/bin/terebyte-desktop",
+      "sha256": "e9c044e8be42f40e279602788f7d48f3a57c149f62574cb96b0aaf784754f731"
+    },
+    {
+      "platform": "Linux",
+      "package": "Terebyte_2026.11.5_amd64.AppImage",
+      "program": "usr/bin/terebyte-desktop (inside)",
+      "sha256": "a4bde080b500162626ded2e7cfeb4b506766ea2af98828616b1d02f61319aeea"
+    },
+    {
+      "platform": "Windows",
+      "package": "Terebyte_2026.11.5_x64-setup.exe",
+      "program": "terebyte-desktop.exe",
+      "sha256": "4070de6cfba94034ea2e0549567286af230a9064b62e9cd657adf904f8c79abe"
+    },
+    {
+      "platform": "macOS",
+      "package": "Terebyte_2026.11.5_universal.dmg",
+      "program": "Terebyte.app/Contents/MacOS/terebyte-desktop",
+      "sha256": "80e3e0487328d524736a8fd0d4d60d7a9a9ca97ef88abeea98adcb59c5203988"
+    }
+  ]
+}
